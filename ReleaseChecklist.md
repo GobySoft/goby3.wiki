@@ -8,8 +8,8 @@ Goby Release Checklist:
 * Click "Draft a new release" at https://github.com/GobySoft/goby3/releases
 * Grab the source tarball for the release using `git archive`:
 
-        RELEASE=3.0.1~alpha2
-        TAG=3.0.1_alpha2
+        TAG=3.0.0_alpha3
+        RELEASE=$(echo $TAG | sed 's/_/~/')
         git archive --prefix=goby3-$RELEASE/ -o goby3-$RELEASE.tar.gz $TAG
 
 * Build the Debian source package
