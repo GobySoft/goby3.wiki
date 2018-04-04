@@ -15,6 +15,7 @@ Goby Release Checklist:
 * Build the Debian source package
        
         mv goby3-$RELEASE.tar.gz ~/deb/src/goby3_$RELEASE.orig.tar.gz
+        cd ~/deb/src
         tar xfz goby3_$RELEASE.orig.tar.gz 
         cd goby3-$RELEASE
         git clone https://github.com/GobySoft/goby-debian.git -b 3.0 debian
