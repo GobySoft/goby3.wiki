@@ -18,7 +18,7 @@ Goby Release Checklist:
         cd ~/deb/src
         tar xfz goby3_$RELEASE.orig.tar.gz 
         cd goby3-$RELEASE
-        git clone https://github.com/GobySoft/goby-debian.git -b 3.0 debian
+        git clone git@github.com:GobySoft/goby-debian.git -b 3.0 debian
         cd debian
         dch -i
         # edit release notes for one of the Ubuntu LTS releases
