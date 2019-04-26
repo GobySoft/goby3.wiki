@@ -4,32 +4,32 @@ Goby Release Checklist:
 * Check build and unit tests
 * Update version, release date (and soversion, if relevant) in `CMakeLists.txt`
 * Update release notes in release.txt
-* Commit and push updated version, etc.
+* Commit
+* Tag with version (e.g. git tag 3.0.1)
+* Push with tags (git push && git push --tags)
 * Click "Draft a new release" at https://github.com/GobySoft/goby3/releases
-* Grab the source tarball for the release using `git archive`:
 
-        TAG=3.0.0_alpha3
-        RELEASE=$(echo $TAG | sed 's/_/~/')
-        git archive --prefix=goby3-$RELEASE/ -o goby3-$RELEASE.tar.gz $TAG
+(optionally for PPA, after CircleCI finishes)
 
-* Build the Debian source package
-       
-        mv goby3-$RELEASE.tar.gz ~/deb/src/goby3_$RELEASE.orig.tar.gz
+ * Fetch source from packages.gobysoft.org:
+
         cd ~/deb/src
-        tar xfz goby3_$RELEASE.orig.tar.gz 
-        cd goby3-$RELEASE
-        git clone git@github.com:GobySoft/goby-debian.git -b 3.0 debian
-        cd debian
-        dch -i
-        # edit release notes for one of the Ubuntu LTS releases
-        debuild -S -sa
-        
-* Edit changelog for the other Ubuntu LTS releases
-     
-        emacs changelog 
-        # change release name and release distro
-        debuild -S -sd
+        apt-get source goby3
 
-* Upload to PPA
+ * Build the Debian source package	
+       	
+        cd goby3-3.0.1
+        cd debian	
+        # edit release notes for one of the Ubuntu LTS releases	
+        emacs changelog
+        debuild -S -sa	
 
-        dput ppa:goby-dev/ppa goby3_*.changes
+ * Edit changelog for the other Ubuntu LTS releases	
+
+        emacs changelog 	
+        # change release name and release distro	
+        debuild -S -sd	
+
+ * Upload to PPA	
+
+         dput ppa:goby-dev/ppa goby3_*.changes	
