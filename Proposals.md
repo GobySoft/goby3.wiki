@@ -11,6 +11,7 @@ This is the table of contents for new feature proposals.
 ### Accepted, needs-implementer
 
 * [Proposal 1: `goby` command line tool](proposal-1-command-line-tool): `goby` command line tool.
+* [Proposal 5: goby_ros_gateway](Proposal-5-Goby-ROS-Gateway): Gateway tool between Goby3 interprocess and ROS, in the similar manner as the `goby_moos_gateway`.
 
 ### Accepted, work-in-progress
 
