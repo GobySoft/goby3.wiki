@@ -4,6 +4,7 @@ Goby Release Checklist:
 * Check build and unit tests
 * Update version, release date (and soversion, if relevant) in `CMakeLists.txt`
 * Update release notes in release.txt
+* Run `goby3/scripts/update_copyright.sh`
 * Commit
 * Tag with version (e.g. git tag 3.0.1)
 * Push with tags (git push && git push --tags)
