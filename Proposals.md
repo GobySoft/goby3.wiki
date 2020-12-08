@@ -15,8 +15,8 @@ This is the table of contents for new feature proposals.
 
 ### Accepted, work-in-progress
 
-* [Proposal 2: Wait Until Triggered](Proposal-2-Wait-until-triggered): Goby applications should block until the system is ready.
-
 ### Completed
  
+* [Proposal 2: Wait Until Triggered](Proposal-2-Wait-until-triggered): Goby applications should block until the system is ready.
+
 ### Rejected
